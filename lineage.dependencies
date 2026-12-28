@@ -6,10 +6,5 @@
   {
     "repository": "android_hardware_mediatek",
     "target_path": "hardware/mediatek"
-  },
-  {
-    "repository": "android_kernel_gigaset_mt6789",
-    "target_path": "kernel/gigaset/mt6789"
   }
 ]
-

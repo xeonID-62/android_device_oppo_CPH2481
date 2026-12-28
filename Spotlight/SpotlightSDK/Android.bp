@@ -1,8 +1,0 @@
-java_library_static {
-    name: "volla_spotlight_sdk",
-
-    srcs: [
-        "src/**/*.java",
-        "src/**/*.aidl",
-    ],
-}

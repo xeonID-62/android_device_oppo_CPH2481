@@ -36,7 +36,7 @@ PRODUCT_PACKAGES += \
 
 # AAPT
 PRODUCT_AAPT_CONFIG := normal
-PRODUCT_AAPT_PREF_CONFIG := xhdpi
+PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
 # Audio
 PRODUCT_PACKAGES += \
@@ -103,8 +103,8 @@ PRODUCT_PACKAGES_DEBUG += \
     bootctl
 
 # Boot animation
-TARGET_SCREEN_HEIGHT := 1560
-TARGET_SCREEN_WIDTH := 720
+TARGET_SCREEN_HEIGHT := 2400
+TARGET_SCREEN_WIDTH := 1080
 
 # Camera
 PRODUCT_PACKAGES += \
@@ -246,9 +246,8 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.lights-service.GX4 \
-    android.hardware.light@2.0.vendor \
-    SpotlightRing
+    android.hardware.lights-service.CPH2481 \
+    android.hardware.light@2.0.vendor
 
 # Lineage Health
 PRODUCT_PACKAGES += \
@@ -259,7 +258,7 @@ $(call soong_config_set,lineage_health,charging_control_charging_enabled,0)
 $(call soong_config_set,lineage_health,charging_control_charging_disabled,1)
 
 # Init
-$(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):init_gigaset_gx4)
+$(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):init_oppo_cph2481)
 
 # Media
 PRODUCT_PACKAGES += \
@@ -316,9 +315,9 @@ PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += \
     $(LOCAL_PATH)/overlay-lineage
 
 PRODUCT_PACKAGES += \
-    FrameworksResOverlayGX4 \
-    SystemUIOverlayGX4 \
-    TelephonyOverlayGX4 \
+    FrameworksResOverlayCPH2481 \
+    SystemUIOverlayCPH2481 \
+    TelephonyOverlayCPH2481 \
     TetheringResOverlay \
     WifiResOverlay
 
@@ -475,4 +474,4 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf
 
 # Inherit the proprietary files
-$(call inherit-product, vendor/gigaset/GX4/GX4-vendor.mk)
+$(call inherit-product-if-exists, vendor/oppo/CPH2481/CPH2481-vendor.mk)

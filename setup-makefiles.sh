@@ -8,8 +8,8 @@
 
 set -e
 
-DEVICE=GX4
-VENDOR=gigaset
+DEVICE=CPH2481
+VENDOR=oppo
 
 # Load extract_utils and do some sanity checks
 MY_DIR="${BASH_SOURCE%/*}"
@@ -38,7 +38,7 @@ sed -i "/TARGET_DEVICE/d" "$ANDROIDMK"
 sed -i "/add-radio-file/d" "$ANDROIDMK"
 
 cat << EOF >> "$ANDROIDMK"
-ifneq (\$(filter GX4 vidofnir,\$(TARGET_DEVICE)),)
+ifneq (\$(filter CPH2481,\$(TARGET_DEVICE)),)
 
 RADIO_FILES := \$(wildcard \$(LOCAL_PATH)/radio/\$(TARGET_DEVICE)/*)
 \$(foreach f, \$(notdir \$(RADIO_FILES)), \\

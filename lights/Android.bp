@@ -14,10 +14,10 @@
 // limitations under the License.
 
 cc_binary {
-    name: "android.hardware.lights-service.GX4",
+    name: "android.hardware.lights-service.CPH2481",
     relative_install_path: "hw",
-    init_rc: ["android.hardware.lights.GX4.rc"],
-    vintf_fragments: ["android.hardware.lights.GX4.xml"],
+    init_rc: ["android.hardware.lights.CPH2481.rc"],
+    vintf_fragments: ["android.hardware.lights.CPH2481.xml"],
     vendor: true,
     shared_libs: [
         "libbase",

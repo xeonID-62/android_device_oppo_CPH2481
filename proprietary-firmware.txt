@@ -1,4 +1,4 @@
-# Firmware - from GX4_PRO-user 12 SP1A.210812.016 1706147281 release-keys
+# Firmware - from CPH2481-user 12 SP1A.210812.016 1706147281 release-keys
 dpm.img;AB
 gz.img;AB
 lk.img;AB

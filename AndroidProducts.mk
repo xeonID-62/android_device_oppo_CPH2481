@@ -1,17 +1,13 @@
 #
-# Copyright (C) 2022 The LineageOS Project
+# Copyright (C) 2022-2026 The LineageOS Project
 #
 # SPDX-License-Identifier: Apache-2.0
 #
 
 PRODUCT_MAKEFILES := \
-    lineage_GX4:$(LOCAL_DIR)/GX4/lineage_GX4.mk \
-    lineage_vidofnir:$(LOCAL_DIR)/vidofnir/lineage_vidofnir.mk
+    lineage_CPH2481:$(LOCAL_DIR)/CPH2481/lineage_CPH2481.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_GX4-user \
-    lineage_GX4-userdebug \
-    lineage_GX4-eng \
-    lineage_vidofnir-user \
-    lineage_vidofnir-userdebug \
-    lineage_vidofnir-eng
+    lineage_CPH2481-user \
+    lineage_CPH2481-userdebug \
+    lineage_CPH2481-eng

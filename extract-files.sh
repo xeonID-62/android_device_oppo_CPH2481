@@ -8,8 +8,8 @@
 
 set -e
 
-DEVICE=GX4
-VENDOR=gigaset
+DEVICE=CPH2481
+VENDOR=oppo
 
 # Load extract_utils and do some sanity checks
 MY_DIR="${BASH_SOURCE%/*}"

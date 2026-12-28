@@ -15,7 +15,7 @@
  * limitations under the License.
  */
 
-#define LOG_TAG "android.hardware.lights-service.GX4"
+#define LOG_TAG "android.hardware.lights-service.CPH2481"
 
 #include "Lights.h"
 #include <android-base/file.h>

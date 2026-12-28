@@ -68,7 +68,7 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_MKBOOTIMG_ARGS += --board ""
 
 # Display
-TARGET_SCREEN_DENSITY := 320
+TARGET_SCREEN_DENSITY := 420
 
 # Filesystem
 TARGET_USERIMAGES_USE_F2FS := true
@@ -77,8 +77,9 @@ TARGET_USERIMAGES_USE_EXT4 := true
 # Kernel
 TARGET_KERNEL_ARCH := arm64
 TARGET_KERNEL_HEADER_ARCH := arm64
-TARGET_KERNEL_SOURCE := kernel/gigaset/mt6789
-TARGET_KERNEL_CONFIG := gki_defconfig gx4.config entry_level.config
+TARGET_KERNEL_SOURCE := kernel/oppo/mt6789
+# TODO(CPH2481): sesuaikan dengan defconfig/fragment kernel OPPO MT6789
+TARGET_KERNEL_CONFIG := gki_defconfig
 TARGET_KERNEL_DTB := mediatek/mt6789.dtb mediatek/k6789v1_64.dtbo
 TARGET_KERNEL_CLANG_COMPILE := true
 TARGET_KERNEL_CLANG_VERSION := r416183b
@@ -110,7 +111,6 @@ BOARD_MTK_DYNAMIC_PARTITIONS_PARTITION_LIST := system product vendor vendor_dlkm
 BOARD_MTK_DYNAMIC_PARTITIONS_SIZE := 9659482112 # BOARD_SUPER_PARTITION_SIZE - 4MB
 
 # Reserve space for gapps install
--include vendor/lmodroid/config/BoardConfigReservedSize.mk
 
 BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_PRODUCTIMAGE_FILE_SYSTEM_TYPE := ext4
@@ -193,4 +193,4 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 WIFI_HIDL_FEATURE_DUAL_INTERFACE := true
 
 # Inherit the proprietary files
-include vendor/gigaset/GX4/BoardConfigVendor.mk
+-include vendor/oppo/CPH2481/BoardConfigVendor.mk
