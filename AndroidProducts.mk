@@ -5,7 +5,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    lineage_CPH2481:$(LOCAL_DIR)/CPH2481/lineage_CPH2481.mk
+    lineage_CPH2481:$(LOCAL_DIR)/lineage_CPH2481.mk
 
 COMMON_LUNCH_CHOICES := \
     lineage_CPH2481-bp1a-user \
